@@ -56,6 +56,7 @@ class AlyxDancer {
     
   }
   
+  
    
   display() {
     this.r = map(this.f, 90, 110, 200, 50);
